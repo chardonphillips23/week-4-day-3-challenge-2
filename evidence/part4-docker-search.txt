@@ -1,0 +1,36 @@
+$ docker search --limit 5 redis
+NAME                       DESCRIPTION                                     STARS     OFFICIAL
+mcp/redis                  Access to Redis database operations.            14        
+redis                      Redis is the world’s fastest data platform f…   13645     [OK]
+redis/redis-stack-server   redis-stack-server installs a Redis server w…   104       
+redis/redis-stack          redis-stack installs a Redis server with add…   164       
+redis/redisinsight         Redis Insight - our best official GUI for Re…   55        
+[exit 0]
+
+$ docker search --limit 5 mongo
+NAME               DESCRIPTION                                     STARS     OFFICIAL
+mongo              MongoDB document databases provide high avai…   10759     [OK]
+circleci/mongo     CircleCI images for MongoDB                     16        
+rootpublic/mongo                                                   0         
+corpusops/mongo    https://github.com/corpusops/docker-images/     0         
+uselagoon/mongo                                                    0         
+[exit 0]
+
+$ docker search --limit 5 jenkins
+NAME                    DESCRIPTION                                     STARS     OFFICIAL
+jenkins/jenkins         The leading open source automation server       4263      
+jenkins                 DEPRECATED; use "jenkins/jenkins:lts" instead   5695      [OK]
+jenkins/inbound-agent   This is an image for Jenkins agents using TC…   146       
+jenkins/ssh-agent       Docker image for Jenkins agents connected ov…   67        
+jenkins/agent           This is a base image, which provides the Jen…   82        
+[exit 0]
+
+$ docker search --limit 5 grafana
+NAME                             DESCRIPTION                                     STARS     OFFICIAL
+mcp/grafana                      MCP server for Grafana                          23        
+grafana/grafana                  The official Grafana docker container           3602      
+grafana/loki                     Loki - Cloud Native Log Aggregation by Grafa…   340       
+grafana/grafana-oss              The repo for the Grafana OSS edition            138       
+grafana/grafana-image-renderer                                                   35        
+[exit 0]
+

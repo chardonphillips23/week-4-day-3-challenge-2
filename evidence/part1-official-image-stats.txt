@@ -1,0 +1,5 @@
+nginx      pulls=13,723,939,805 stars=21,448 official=True
+node       pulls=7,721,613,570 stars=14,216 official=True
+python     pulls=9,912,390,290 stars=10,564 official=True
+postgres   pulls=13,242,479,012 stars=15,073 official=True
+redis      pulls=11,952,142,036 stars=13,647 official=True

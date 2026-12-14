@@ -1,0 +1,4 @@
+nginx:latest       amd64 compressed=66.9 MB  last_pushed=2026-12-09
+nginx:alpine       amd64 compressed=28.8 MB  last_pushed=2026-12-14
+nginx:1.27         amd64 compressed=72.4 MB  last_pushed=2025-06-11
+nginx:1.27-alpine  amd64 compressed=21.0 MB  last_pushed=2025-04-16

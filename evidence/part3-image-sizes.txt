@@ -1,0 +1,26 @@
+$ docker images --format table {{.Repository}}:{{.Tag}}	{{.Size}} nginx:alpine
+REPOSITORY:TAG   SIZE
+nginx:alpine     103MB
+[exit 0]
+
+$ docker images --format table {{.Repository}}:{{.Tag}}	{{.Size}} postgres:15-alpine
+REPOSITORY:TAG       SIZE
+postgres:15-alpine   423MB
+[exit 0]
+
+$ docker images --format table {{.Repository}}:{{.Tag}}	{{.Size}} cjphillips/*
+REPOSITORY:TAG                             SIZE
+cjphillips/voice-generator-backend:local   286MB
+cjphillips/voice-generator-backend:v1      352MB
+[exit 0]
+
+$ docker images --format table {{.Repository}}:{{.Tag}}	{{.Size}} my-custom-postgres
+REPOSITORY:TAG              SIZE
+my-custom-postgres:latest   678MB
+[exit 0]
+
+$ docker images --format table {{.Repository}}:{{.Tag}}	{{.Size}} python-db-client
+REPOSITORY:TAG            SIZE
+python-db-client:latest   1.67GB
+[exit 0]
+

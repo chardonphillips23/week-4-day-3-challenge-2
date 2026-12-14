@@ -1,0 +1,53 @@
+$ docker pull postgres:15-alpine
+15-alpine: Pulling from library/postgres
+ea49bfd09549: Pulling fs layer
+675b2735356f: Pulling fs layer
+505b77b628b7: Pulling fs layer
+a6f75ddcaa31: Pulling fs layer
+d1cdede50d11: Pulling fs layer
+ba1b13fb590d: Pulling fs layer
+58abde98e758: Pulling fs layer
+9da433b04da5: Pulling fs layer
+6d8fa1ad8900: Pulling fs layer
+f014fae4e9e5: Pulling fs layer
+5360a0651d5a: Download complete
+ea49bfd09549: Download complete
+675b2735356f: Download complete
+a6f75ddcaa31: Download complete
+76fbda6e57b8: Download complete
+505b77b628b7: Download complete
+9da433b04da5: Download complete
+9da433b04da5: Pull complete
+6d8fa1ad8900: Download complete
+f014fae4e9e5: Download complete
+d1cdede50d11: Download complete
+6d8fa1ad8900: Pull complete
+f014fae4e9e5: Pull complete
+a6f75ddcaa31: Pull complete
+ba1b13fb590d: Download complete
+ba1b13fb590d: Pull complete
+58abde98e758: Download complete
+ea49bfd09549: Pull complete
+675b2735356f: Pull complete
+505b77b628b7: Pull complete
+d1cdede50d11: Pull complete
+58abde98e758: Pull complete
+Digest: sha256:d8b7ec839863b06e7767043b78fe457abac4a467d515669f33db72fa6a232f0d
+Status: Downloaded newer image for postgres:15-alpine
+docker.io/library/postgres:15-alpine
+[exit 0]
+
+$ docker run -d --name test-db -e POSTGRES_PASSWORD=mysecretpassword -e POSTGRES_DB=testdb -p 5433:5432 postgres:15-alpine
+c3c9f4d4bcab15966710c00ef52910490c825a02c385d24c7d82043d63490bfc
+[exit 0]
+
+$ docker exec test-db psql -U postgres -d testdb -c CREATE TABLE test (id SERIAL, name VARCHAR(50)); -c INSERT INTO test (name) VALUES ('Docker is cool!'); -c SELECT * FROM test;
+CREATE TABLE
+INSERT 0 1
+ id |      name       
+----+-----------------
+  1 | Docker is cool!
+(1 row)
+
+[exit 0]
+

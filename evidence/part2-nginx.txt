@@ -1,0 +1,74 @@
+$ docker pull nginx:alpine
+alpine: Pulling from library/nginx
+fe837e6077ba: Pulling fs layer
+77a945055765: Pulling fs layer
+ef62e256298d: Pulling fs layer
+6ce721e28a66: Pulling fs layer
+c1e509c390ee: Pulling fs layer
+3429d57a3338: Pulling fs layer
+d880aa91b03b: Pulling fs layer
+b90627b8f429: Pulling fs layer
+3d2a744d1847: Download complete
+6ce721e28a66: Download complete
+dd1f33ae2673: Download complete
+ef62e256298d: Download complete
+c1e509c390ee: Download complete
+3429d57a3338: Download complete
+77a945055765: Download complete
+d880aa91b03b: Download complete
+b90627b8f429: Download complete
+b90627b8f429: Pull complete
+6ce721e28a66: Pull complete
+ef62e256298d: Pull complete
+c1e509c390ee: Pull complete
+77a945055765: Pull complete
+d880aa91b03b: Pull complete
+3429d57a3338: Pull complete
+fe837e6077ba: Download complete
+fe837e6077ba: Pull complete
+Digest: sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
+Status: Downloaded newer image for nginx:alpine
+docker.io/library/nginx:alpine
+[exit 0]
+
+$ docker run -d -p 8080:80 --name test-nginx nginx:alpine
+192395f379a3422fa25977f032df93f807bb327508f52786b2eabaad49adc59d
+[exit 0]
+
+$ curl -s http://localhost:8080
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to nginx!</title>
+<style>
+html { color-scheme: light dark; }
+body { width: 35em; margin: 0 auto;
+font-family: Tahoma, Verdana, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Welcome to nginx!</h1>
+<p>If you see this page, nginx is successfully installed and working.
+Further configuration is required for the web server, reverse proxy, 
+API gateway, load balancer, content cache, or other features.</p>
+
+<p>For online documentation and support please refer to
+<a href="https://nginx.org/">nginx.org</a>.<br/>
+To engage with the community please visit
+<a href="https://community.nginx.org/">community.nginx.org</a>.<br/>
+For enterprise grade support, professional services, additional 
+security features and capabilities please refer to
+<a href="https://f5.com/nginx">f5.com/nginx</a>.</p>
+
+<p><em>Thank you for using nginx.</em></p>
+</body>
+</html>
+[exit 0]
+
+$ docker exec test-nginx sh -c echo "<h1>Hello from Docker!</h1><p>Week 4 Day 3 Challenge 2 - chardon</p>" > /usr/share/nginx/html/index.html
+[exit 0]
+
+$ curl -s http://localhost:8080
+<h1>Hello from Docker!</h1><p>Week 4 Day 3 Challenge 2 - chardon</p>
+[exit 0]
+
